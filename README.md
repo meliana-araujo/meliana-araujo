@@ -1,7 +1,7 @@
 👋 Hi, I'm Meliana da Costa Araújo
 
 📍 Dili, Timor-Leste
-🎓 Computer Science Student | Dili Institute of Technology (DIT)
+🎓 Computer Science Student
 🛡️ Aspiring SOC Analyst | Cyber Security Learner
 
 ### About Me
